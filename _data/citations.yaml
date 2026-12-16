@@ -834,6 +834,26 @@
   - precision brain health
   plugin: sources.py
   file: sources.yaml
+- title: Selective neural-BOLD state correspondence reveals a conserved brain-state
+    motif across modalities and species
+  image: images/sfn_2026_linnea.png
+  authors:
+  - Linnea Hoheisel
+  - Jacob Kang
+  - Archana Sathiyamoorthy
+  - Francesca Mandino
+  - Edward Bernat
+  - Evelyn Lake
+  - Nan Xu
+  publisher: Society for Neuroscience 2026 Annual Meeting
+  date: '2026-11-14'
+  type: conference
+  tags:
+  - conference
+  - brain dynamics
+  - cross-species
+  plugin: sources.py
+  file: sources.yaml
 - title: A conserved brain state linking neural and hemodynamic dynamics to spontaneous
     movement across species
   image: images/BRAIN_Initiative_Conference_2026_Jacob.png
