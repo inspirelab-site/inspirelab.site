@@ -14,7 +14,8 @@
 #     - other (e.g., recognition)
 
 #Zhao-pre3-2026
-- id: https://doi.org/10.64898/2026.12.11.26370283
+- id: doi:10.64898/2026.12.11.26370283
+  publisher: medRxiv
   date: 2026-12-15
   type: journal
   tags:
