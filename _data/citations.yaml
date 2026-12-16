@@ -1,5 +1,27 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.64898/2026.12.11.26370283
+  title: 'From Brain Forecasts to Symptom Prediction: A Case Study in Video-Based
+    Rehabilitation for Post-Concussive Vestibular Dysfunction'
+  authors:
+  - Junhao Zhao
+  - Jacob Kang
+  - Vishwadeep Ahluwalia
+  - Jason W Allen
+  - Nan Xu
+  publisher: medRxiv
+  date: '2026-12-15'
+  link: https://doi.org/hcxfrw
+  orcid: 0000-0002-3900-3220
+  nan-xu-list: true
+  plugin: sources.py
+  file: sources.yaml
+  type: journal
+  tags:
+  - preprint
+  - brain dynamics
+  - neuro AI/ML
+  - precision brain health
 - id: doi:10.48550/ARXIV.2611.04041
   title: When Model Complexity Matters in Cross-Subject Naturalistic fMRI Prediction
   authors:
@@ -764,26 +786,6 @@
   - causal interactions
   - modeling
   - brain dynamics
-- id: https://doi.org/10.64898/2026.12.11.26370283
-  title: 'From Brain Forecasts to Symptom Prediction: A Case Study in Video-Based
-    Rehabilitation for Post-Concussive Vestibular Dysfunction'
-  authors:
-  - Junhao Zhao
-  - Jacob Kang
-  - Vishwadeep Ahluwalia
-  - Jason W Allen
-  - Nan Xu
-  publisher: Radiology and Imaging
-  date: '2026-12-15'
-  link: http://medrxiv.org/lookup/doi/10.64898/2026.12.11.26370283
-  type: journal
-  tags:
-  - preprint
-  - brain dynamics
-  - neuro AI/ML
-  - precision brain health
-  plugin: sources.py
-  file: sources.yaml
 - id: doi:10.48550/ARXIV.2609.32774
   title: 'Beyond Gaussian Assumptions: Distribution-Aware Channel Capacity for Effective
     Connectivity'
