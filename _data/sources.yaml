@@ -416,7 +416,7 @@
 - #id: sfn20261
   title: "Selective neural-BOLD state correspondence reveals a conserved brain-state motif across modalities and species"
   image: images/sfn_2026_linnea.png
-  description: "> **Society of Neuroscience Trainee Development Award**"
+  description: "> **Society for Neuroscience Trainee Professional Development Award (TPDA)**"
   authors:
     - Linnea Hoheisel
     - Jacob Kang
@@ -428,10 +428,15 @@
   publisher: Society for Neuroscience 2026 Annual Meeting
   date: '2026-11-14'
   type: conference
+  buttons:
+    - type: article
+      text: article
+      link: https://bioe.umd.edu/news/story/bioe-postdoctoral-researcher-receives-2026-sfn-award-for-neuroscience-research
   tags:
     - conference
     - brain dynamics
     - cross-species
+    - recognition
 
 - #id: bic2026b
   title: "A conserved brain state linking neural and hemodynamic dynamics to spontaneous movement across species"
