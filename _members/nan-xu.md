@@ -3,7 +3,7 @@ name: Nan Xu
 image: team/images/nan-xu.jpg
 role: pi
 description: "Assistant Professor"
-affiliation: "Fischell Department of Bioengineering, Department of Electrical & Computer Engineering, Brain and Behavior Institute"
+affiliation: "Fischell Department of Bioengineering, Department of Electrical & Computer Engineering, Brain and Behavior Institute, Artificial Intelligence Interdisciplinary Institute at Maryland (AIM)"
 brief-desc:  "University of Maryland, College Park"
 links:
   email: nanxu@umd.edu
