@@ -484,7 +484,9 @@
     - neuro AI/ML
     - cross-species
 
-- #id: embc2026
+- id: doi:10.1109/EMBC60369.2026.11837099
+  link: https://ieeexplore.ieee.org/document/11837099
+  link_doi: true
   title: "Channel Capacity as a Dynamic Effective Connectivity Measure for Functional Neuroimaging"
   description: "> **Oral Presentation.**"
   authors:
