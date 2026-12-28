@@ -938,9 +938,9 @@
   - cross-species
   plugin: sources.py
   file: sources.yaml
-- title: Channel Capacity as a Dynamic Effective Connectivity Measure for Functional
+- id: doi:10.1109/EMBC60369.2026.11837099
+  title: Channel Capacity as a Dynamic Effective Connectivity Measure for Functional
     Neuroimaging
-  description: '> **Oral Presentation.**'
   authors:
   - Jianan Jian
   - Benjamin Li
@@ -949,7 +949,11 @@
   - Evelyn Lake
   - Nan Xu
   publisher: IEEE Engineering in Medicine and Biology Conference (EMBC)
+  pmid: '43232707'
   date: '2026-07-28'
+  link: https://ieeexplore.ieee.org/document/11837099
+  link_doi: true
+  description: '> **Oral Presentation.**'
   type: conference
   tags:
   - conference
