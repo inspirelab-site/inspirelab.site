@@ -78,7 +78,12 @@
         </span>
         <span class="citation-id">
           {% if citation.id %}
-            &nbsp;·&nbsp;{{ citation.id }}
+            &nbsp;·&nbsp;
+            {%- if citation.link_doi and citation.link -%}
+              <a href="{{ citation.link | relative_url | escape }}">{{ citation.id }}</a>
+            {%- else -%}
+              {{ citation.id }}
+            {%- endif -%}
           {% endif %}
         </span>
       </div>
