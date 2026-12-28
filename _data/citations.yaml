@@ -113,12 +113,16 @@
   - Nan Xu
   publisher: openRxiv
   pmid: '41959056'
+  pmcid: PMC13060110
   date: '2026-03-31'
   link: https://doi.org/hbvg32
   orcid: 0000-0002-3900-3220
   nan-xu-list: true
   plugin: sources.py
   file: sources.yaml
+  equal_contributors:
+  - 2
+  - 3
   type: journal
   buttons:
   - type: source
@@ -173,6 +177,10 @@
   nan-xu-list: true
   plugin: sources.py
   file: sources.yaml
+  equal_contributors:
+  - 6
+  - 7
+  - 8
   type: journal
   buttons:
   - type: source
@@ -323,6 +331,7 @@
   - Eric H. Schumacher
   publisher: Cognitive, Affective, &amp; Behavioral Neuroscience
   pmid: '38253775'
+  pmcid: PMC10979291
   date: '2024-01-22'
   link: https://doi.org/gt44tf
   orcid: 0000-0002-3900-3220
@@ -370,6 +379,7 @@
   - Shella D. Keilholz
   publisher: Imaging Neuroscience
   pmid: '37701786'
+  pmcid: PMC10494556
   date: '2023-08-01'
   link: https://doi.org/gt44ng
   orcid: 0000-0002-3900-3220
@@ -412,6 +422,7 @@
   - Shella D. Keilholz
   publisher: Aperture Neuro
   pmid: '37654427'
+  pmcid: PMC10469192
   date: '2023-08-09'
   link: https://doi.org/gt44nh
   orcid: 0000-0002-3900-3220
@@ -505,6 +516,9 @@
   nan-xu-list: true
   plugin: sources.py
   file: sources.yaml
+  equal_contributors:
+  - 3
+  - 4
   type: journal
   image: papers/images/xu-ni-2021-brain.jpg
   buttons:
@@ -576,8 +590,8 @@
   title: 'Digging deeper: methodologies for high-content phenotyping in Caenorhabditis
     elegans'
   authors:
-  - Nan Xu+
-  - Dhaval S Patel+
+  - Nan Xu
+  - Dhaval S Patel
   - Hang Lu
   publisher: Lab Animal
   pmid: '31217565'
@@ -589,7 +603,9 @@
   plugin: sources.py
   file: sources.yaml
   type: journal
-  description: +equal contributions
+  equal_contributors:
+  - 1
+  - 2
   tags:
   - journal
   - deep phenotyping
@@ -849,6 +865,9 @@
   file: sources.yaml
 - title: Selective neural-BOLD state correspondence reveals a conserved brain-state
     motif across modalities and species
+  equal_contributors:
+  - 1
+  - 2
   image: images/sfn_2026_linnea.png
   description: '> **Society for Neuroscience Trainee Professional Development Award
     (TPDA)**'
@@ -876,6 +895,9 @@
   file: sources.yaml
 - title: A conserved brain state linking neural and hemodynamic dynamics to spontaneous
     movement across species
+  equal_contributors:
+  - 1
+  - 2
   image: images/BRAIN_Initiative_Conference_2026_Jacob.png
   authors:
   - Jacob Kang
