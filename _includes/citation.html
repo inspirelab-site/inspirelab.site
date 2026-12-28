@@ -45,7 +45,7 @@
         {%- for author in citation.authors -%}
           {{- author -}}
           {%- if citation.equal_contributors contains forloop.index -%}
-            <sup title="Equal contribution" aria-label="Equal contribution">+</sup>
+            <sup title="Equal contributions" aria-label="Equal contributions">+</sup>
           {%- endif -%}
           {%- unless forloop.last -%},{%- endunless -%}
         {%- endfor -%}
