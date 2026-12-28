@@ -3,6 +3,20 @@
 $thumb-size: 170px;
 $wrap: 800px;
 
+.contribution-key {
+  color: var(--dark-gray);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.contribution-key sup,
+.citation-authors sup {
+  font-size: 0.8em;
+  font-weight: var(--bold);
+  line-height: 0;
+  vertical-align: super;
+}
+
 .citation-container {
   container-type: inline-size;
 }
