@@ -18,7 +18,7 @@ nav:
 {% include tags.html tags="preprint, journal, conference, recognition" %}
 {% include tags.html tags="neuro AI/ML, theory, brain dynamics, cross-species, precision brain health" %}
 
-<div class="contribution-key"><sup>+</sup> <em>Equal contribution</em></div>
+<div class="contribution-key"><sup>+</sup> <em>Equal contributions</em></div>
 
 {% include search-info.html %}
 
