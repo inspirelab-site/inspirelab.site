@@ -1,4 +1,5 @@
 # Please follow the order and template below to tag items
+#   equal_contributors: [1, 2] marks the first and second authors on this paper.
 #   tags for paper type:
 #     - book
 #     - preprint
@@ -77,7 +78,8 @@
 
 
 #Jian-SWcC-2026
-- id: doi:10.64898/2026.03.28.714906 
+- id: doi:10.64898/2026.03.28.714906
+  equal_contributors: [2, 3]
   type: journal
   buttons:
     - type: source
@@ -117,6 +119,7 @@
   
 #Xu-SWpC-2026
 - id: doi:10.64898/2026.02.15.706049
+  equal_contributors: [6, 7, 8]
   type: journal
   buttons:
     - type: source
@@ -237,6 +240,7 @@
 
 #Xu-NI-2021
 - id: doi:10.1016/j.neuroimage.2020.117628
+  equal_contributors: [3, 4]
   type: journal
   image: papers/images/xu-ni-2021-brain.jpg
   buttons:
@@ -277,11 +281,11 @@
 - id: doi:10.1038/s41684-019-0326-6
   type: journal
   link: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8102135/
-  authors: 
-    - Nan Xu+
-    - Dhaval S Patel+ 
-    - Hang Lu  
-  description: +equal contributions
+  equal_contributors: [1, 2]
+  authors:
+    - Nan Xu
+    - Dhaval S Patel
+    - Hang Lu
   tags:
     - journal
     - deep phenotyping
@@ -415,6 +419,7 @@
 ###################################################################
 - #id: sfn20261
   title: "Selective neural-BOLD state correspondence reveals a conserved brain-state motif across modalities and species"
+  equal_contributors: [1, 2]
   image: images/sfn_2026_linnea.png
   description: "> **Society for Neuroscience Trainee Professional Development Award (TPDA)**"
   authors:
@@ -440,6 +445,7 @@
 
 - #id: bic2026b
   title: "A conserved brain state linking neural and hemodynamic dynamics to spontaneous movement across species"
+  equal_contributors: [1, 2]
   image: images/BRAIN_Initiative_Conference_2026_Jacob.png
   authors: 
     - Jacob Kang
